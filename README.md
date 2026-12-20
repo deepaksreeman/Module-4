@@ -52,6 +52,10 @@ Output:
 78.53981633974483
 ```
 
+### Result
+
+The program executes successfully and produces the expected output.
+
 ---
 
 ## 2. Merge Two Dictionaries
@@ -81,6 +85,10 @@ print(merged)
 ```text
 {'a': 1, 'b': 3, 'c': 4}
 ```
+
+### Result
+
+The program executes successfully and produces the expected output.
 
 ---
 
@@ -116,6 +124,10 @@ Sorted by keys: {'Arun': 95, 'Maya': 82, 'Zoe': 76}
 Sorted by values: {'Zoe': 76, 'Maya': 82, 'Arun': 95}
 ```
 
+### Result
+
+The program executes successfully and produces the expected output.
+
 ---
 
 ## 4. Handle an Index Error
@@ -146,6 +158,10 @@ except IndexError:
 ```text
 You're out of list range
 ```
+
+### Result
+
+The program executes successfully and produces the expected output.
 
 ---
 
@@ -189,3 +205,7 @@ Trees sway.
 ```text
 1
 ```
+
+### Result
+
+The program executes successfully and produces the expected output.
